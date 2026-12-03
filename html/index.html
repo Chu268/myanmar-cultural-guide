@@ -1,0 +1,345 @@
+<!--
+Filename:       index.html
+Author:         Eaint Chu Nay Chi
+Description:    FED CA2
+-->
+<!-- Home Page
+Introduce your chosen theme/cause in a visually engaging way. Clearly state
+your message or objective. -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Home Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="../css/index.css" />
+    <script src="../js/index.js"></script>
+  </head>
+  <body class="home_page">
+    <nav class="navbar navbar-expand-xl navbar-dark fixed-top navbar-colour">
+      <div class="container">
+        <a href="#" class="navbar-brand">MYANMAR</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarText"
+          aria-controls="navbarText"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarText">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-item nav-link"
+              aria-current="page"
+              href="../html/index.html"
+              >HOME</a
+            >
+            <a class="nav-item nav-link" href="../html/informational_page.html"
+              >EXPLORE</a
+            >
+            <a class="nav-item nav-link" href="../html/form.html">FORM</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!--Background Image-->
+    <section
+      class="bg-section d-flex justify-content-center align-items-center text-white"
+    >
+      <p class="lead text-center mt-4 fs-3 fs-md-1">
+        Discover the cultural beauty, history, and unique identity of Myanmar.
+      </p>
+    </section>
+
+    <!--Content Section-->
+
+    <main class="content-section pb-5 mt-4 pt-4">
+      <div class="row row-cols-1 row-cols-xl-2 pb-5">
+        <div class="col mb-4 col-md-6">
+          <div class="px-xs-5 ps-xxl-5 pe-xxl-0">
+            <img
+              src="../graphic_files/bruma.jpg"
+              class="img-fluid rounded"
+              alt="Ancient Burma"
+            />
+            <!--Credit: google.com-->
+          </div>
+        </div>
+        <div class="col mb-lg-4 col-md-6">
+          <div class="px-md-5 pe-lg-5">
+            <p class="d-block d-md-none display-6 bold-element">
+              Myanmar Formerly Known As Burma
+            </p>
+            <p class="d-none d-md-block d-lg-none h4 bold-element pb-xxl-5">
+              Myanmar Formerly Known As Burma
+            </p>
+            <p class="d-none d-lg-block d-xl-none display-5 bold-element pt-3">
+              Myanmar Formerly Known As Burma
+            </p>
+            <p class="d-none d-xl-block display-1 bold-element pb-xxl-5">
+              Myanmar Formerly Known As Burma
+            </p>
+            <p class="pe-5">
+              Myanmar, also known as Burma, is a culturally rich country located
+              in Southeast Asia. Home to over <b>130</b> ethnic groups, it
+              boasts a deep history, diverse traditions, and stunning
+              landscapes. From golden pagodas to vibrant festivals, Myanmar
+              offers a unique blend of heritage and natural beauty.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <h4 class="container fs-3">Let's Guess the Capital City of Myanmar</h4>
+        <div class="row row-cols-1 row-cols-md-3">
+          <div class="col mb-4">
+            <div class="card h-100 custom-card-bg shadow">
+              <img
+                class="card-img-top"
+                src="../graphic_files/yangon3.jpeg"
+                alt="Yangon"
+                height="276.25px"
+              />
+              <!--Credit: google.com-->
+              <div class="card-body">
+                <h4 class="card-title">Yangon</h4>
+
+                <ul class="card-text lh-sm">
+                  <li>Population: Approximately 5.4 million</li>
+                  <li>
+                    Located in the southern part of the country, near the Yangon
+                    River
+                  </li>
+                  <li>
+                    Famous for the Shwedagon Pagoda, a major religious landmark
+                  </li>
+                  <li>
+                    Known for colonial-era buildings and historical architecture
+                  </li>
+                  <li>
+                    Economic and commercial hub with busy ports and markets
+                  </li>
+                </ul>
+
+                <button
+                  class="card-link btn btn-color mt-auto"
+                  data-city="Yangon"
+                  onclick="showCityInfo('Yangon')"
+                >
+                  click to reveal
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col mb-4">
+            <div class="card h-100 custom-card-bg shadow">
+              <img
+                class="card-img-top"
+                src="../graphic_files/naypyidaw.jpg"
+                alt="NayPyiDaw Hluttaw"
+              />
+              <!--Credit: google.com-->
+              <div class="card-body">
+                <h4 class="card-title">NayPyiDaw</h4>
+                <ul class="card-text lh-sm">
+                  <li>Population: Around 1 million (widely spread out)</li>
+                  <li>
+                    Located in the central part of the country, between Yangon
+                    and Mandalay
+                  </li>
+                  <li>
+                    Noted for its wide, multi-lane roads and planned
+                    infrastructure
+                  </li>
+                  <li>
+                    Divided into specialized zones like Government Zone, Hotel
+                    Zone, and Residential Zone
+                  </li>
+                  <li>
+                    Features massive buildings such as the Parliament Complex
+                    and city halls
+                  </li>
+                </ul>
+                <button
+                  class="card-link btn btn-color mt-auto"
+                  data-city="Naypyidaw"
+                  onclick="showCityInfo('Naypyidaw')"
+                >
+                  click to reveal
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col mb-4">
+            <div class="card h-100 custom-card-bg shadow">
+              <img
+                class="card-img-top"
+                src="../graphic_files/mandalay2.jpg"
+                alt="Mandalay Palace"
+              />
+              <!--Credit: pinterest.com-->
+              <div class="card-body">
+                <h4 class="card-title">Mandalay</h4>
+                <ul class="card-text lh-sm">
+                  <li>Population: Around 1.2 million</li>
+                  <li>Located in central Myanmar near the Irrawaddy River</li>
+                  <li>Known for Mandalay Hill and Mahamuni Buddha Temple</li>
+                  <li>
+                    Rich in cultural heritage, arts, and traditional
+                    craftsmanship
+                  </li>
+                  <li>Surrounded by ancient cities like Amarapura and Inwa</li>
+                </ul>
+                <button
+                  class="card-link btn btn-color mt-auto"
+                  data-city="Mandalay"
+                  onclick="showCityInfo('Mandalay')"
+                >
+                  click to reveal
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div
+        class="modal fade"
+        id="cityModal"
+        tabindex="-1"
+        aria-labelledby="cityModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="cityModalLabel">City Info</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+              <!-- To be filled by JS -->
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Image Banner -->
+      <section class="py-5">
+        <div class="container text-center">
+          <div class="position-relative img-banner">
+            <img
+              src="../graphic_files/culture1resized.jpg"
+              class="img-fluid w-100"
+              alt="Elderly Women in Bagan"
+            />
+            <!--Credit: pinterest.com-->
+            <div
+              class="position-absolute top-50 start-50 translate-middle text-white p-4 img-banner-text"
+            >
+              <h2 class="fw-bold discover-link">
+                <a href="../html/informational_page.html"
+                  >Discover the Heart of Myanmar</a
+                >
+              </h2>
+              <p class="mb-0">
+                A land of golden pagodas, vibrant markets, and timeless
+                traditions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--Quotes Section-->
+      <div class="quote-container">
+        <section class="py-4 quote-section mx-6">
+          <div class="container text-center mx-6">
+            <blockquote class="blockquote mb-3">
+              <p class="fs-5 fst-italic text-secondary quote-text">
+                "A land rooted in rich diversity."
+              </p>
+            </blockquote>
+            <blockquote class="blockquote">
+              <p class="fs-5 fst-italic text-secondary quote-text">
+                "A land where kindness and friendliness thrive."
+              </p>
+            </blockquote>
+          </div>
+        </section>
+      </div>
+      <!--Quick Facts-->
+      <section class="py-5">
+        <div class="container text-center">
+          <h2 class="mb-4 fw-bold">Quick Facts About Myanmar</h2>
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div class="p-4 border rounded shadow-sm bg-white">
+                🌏
+                <h5 class="mt-2">Population</h5>
+                <p>55 million</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="p-4 border rounded shadow-sm bg-white">
+                🏯
+                <h5 class="mt-2">Main Religion</h5>
+                <p>Buddhism</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="p-4 border rounded shadow-sm bg-white">
+                🗣
+                <h5 class="mt-2">Languages</h5>
+                <p>Burmese + Ethnic Languages</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="p-4 border rounded shadow-sm bg-white">
+                🍜
+                <h5 class="mt-2">Famous For</h5>
+                <p>Tea leaf Salad, Pagodas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </main>
+  </body>
+</html>

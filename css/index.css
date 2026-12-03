@@ -1,0 +1,342 @@
+/*
+Filename:       index.css
+Author:         Eaint Chu Nay Chi
+Description:    FED CA2
+*/
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar-colour {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+.nav-colour {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.navbar .nav-link:hover {
+  color: #444;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-item.nav-link:hover {
+  color: #d9a299;
+}
+
+/*-------------------------Home Page--------------------
+-----------------------------------------------------------------*/
+
+.home_page {
+  background-color: #f5e6ca;
+  color: #70513d;
+}
+.card {
+  background-color: #fff8e1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+.card:hover {
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+img {
+  border-radius: 8px;
+}
+
+.bg-section {
+  background-image: url(../graphic_files/1-55d53dee.jpg); /*Credit: google.com*/
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+}
+
+.content-section {
+  color: #3b2b20;
+  background-color: #f5e6ca;
+  padding: 100px 10px;
+}
+
+.bold-element {
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.card-img-top {
+  height: 276.25px;
+  object-fit: cover;
+  width: 100%;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-card-bg {
+  background-color: #f5f0e6;
+  color: #333;
+}
+
+.btn-color {
+  background-color: #c2b280;
+  color: white;
+  transition: background-color 0.3s ease;
+  width: 130px;
+}
+
+.btn-color:hover {
+  background-color: #a8956e;
+}
+
+.discover-link a {
+  color: #c08a00;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.discover-link a:hover {
+  color: #fcb911;
+  text-decoration: none;
+}
+
+.quick-fact-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+  color: #f6d365;
+}
+
+.banner-overlay {
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 12px;
+}
+
+.img-banner {
+  max-height: 550px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.img-banner-text {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+.quote-container {
+  padding: 0 100px;
+}
+@media (max-width: 991.98px) {
+  .quote-container {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+}
+
+.quote-section {
+  background-color: #fff8e1;
+  border-left: 6px solid #c08a00;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.quote-container .quote-section .blockquote {
+  margin-bottom: 1rem;
+}
+
+.blockquote {
+  font-style: italic;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+/*-------------------------Informational Page--------------------
+-----------------------------------------------------------------*/
+.informational_page {
+  color: #444;
+  padding: 0 20px;
+  background: linear-gradient(120deg, #f5f0e6 0%, #f0e8d8 50%, #ece4cc 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.uniform-img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.flip-card {
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+.flip-card.rotated .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.flip-card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flip-card-back {
+  background-color: #f8f9fa;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.flip-card-back h5 {
+  margin-bottom: 0.5rem;
+}
+
+.flip-card-back p {
+  font-size: 0.95rem;
+  color: #333;
+  margin: 0;
+}
+.bg-dyk {
+  background-color: #ffcb61;
+}
+
+.bg-upcoming {
+  background-color: #d25d5d;
+}
+.custom-carousel {
+  width: 400px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+.custom-carousel img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.part101 {
+  background: rgba(255, 255, 255, 0.4);
+}
+.carousel-101 #faq {
+  background-color: #f8f9fa;
+  padding: 2rem;
+}
+
+.film-frame {
+  border: 5px solid black;
+  padding: 5px;
+  background-color: grey;
+  position: relative;
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.accordion-button {
+  background-color: #ded3c4;
+  color: #444;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #ded3c4;
+  color: #444;
+}
+
+.accordion-body {
+  background-color: #fff8e7;
+  color: #444;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+.accordion-item {
+  margin-bottom: 8px;
+}
+
+/*-------------------------Form Page--------------------
+-----------------------------------------------------------------*/
+
+.form_page {
+  background: linear-gradient(120deg, #f5f0e6 0%, #f0e8d8 50%, #ece4cc 100%);
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.form-container {
+  max-width: 700px;
+  margin: 30px auto;
+  background-color: #fff9f3;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(184, 134, 11, 0.2);
+  border: 2px solid #d7c49e;
+}
+.slidebar::-webkit-slider-runnable-track {
+  background-color: #fdd44e;
+}
+
+.form-range::-webkit-slider-thumb {
+  background-color: grey;
+  border: none;
+}
+
+.btn-colour {
+  background: linear-gradient(90deg, #d4af37, #c08a00);
+  border: none;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: background 0.3s ease;
+}
+
+.btn-colour:hover {
+  background: linear-gradient(90deg, #c08a00, #d4af37);
+  box-shadow: 0 0 8px #c08a00;
+}
